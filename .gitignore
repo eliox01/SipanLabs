@@ -1,0 +1,40 @@
+# --- SipanLabs .gitignore ---
+
+# Ignore OS-specific junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore development/IDE files
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Ignore Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Ignore local build artifacts (Generic)
+obj/
+bin/
+*.tmp
+
+# --- PAYLOAD RULES ---
+# By default, ignore ALL executables and libraries to prevent accidental leaks
+*.exe
+*.dll
+*.bin
+*.vbe
+
+# EXPLICITLY ALLOW specific payloads in the Payloads directory
+!Payloads/EXE/TeamsLinker.exe
+!Payloads/DLL/*.dll
+
+# Allow all source code
+!Source/**/*.py
+!Source/**/*.ps1
+!Source/**/*.cs
+!Source/**/*.go
